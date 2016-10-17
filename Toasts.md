@@ -1,6 +1,6 @@
 # Toasts
 
-You can easily put toast messages with this library.
+You can easily post toast messages with this library.
 
 # Usage
 
